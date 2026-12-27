@@ -1,0 +1,16 @@
+{
+  "name": "mening-uyim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ijaradagi uylar, kvartirantlar, to'lovlar va JEK hisobi",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
